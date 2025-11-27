@@ -1,0 +1,256 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+    <title>Organicc S.A - Productos Agropecuarios</title>
+    
+    <!-- Fuentes -->
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;500;600;700&family=Open+Sans:wght@300;400;600&display=swap" rel="stylesheet">
+    
+    <!-- Font Awesome -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    
+    <!-- Estilos -->
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+    <header>
+        <div class="container header-content">
+            <div class="logo" aria-hidden="false">
+                <i class="fas fa-leaf" aria-hidden="true"></i>
+                Organicc<span style="color:var(--accent-color);">S.A</span>
+            </div>
+
+            <button class="mobile-menu-btn" id="mobileMenuBtn" aria-expanded="false" aria-controls="nav-menu" aria-label="Abrir menú">
+                <i class="fas fa-bars"></i>
+            </button>
+
+            <nav role="navigation">
+                <ul id="nav-menu">
+                    <li><a href="#inicio"><i class="fas fa-home"></i> Inicio</a></li>
+                    <li><a href="#productos"><i class="fas fa-leaf"></i> Productos</a></li>
+                    <li><a href="#servicios"><i class="fas fa-tools"></i> Servicios</a></li>
+                    <li><a href="#cultivos"><i class="fas fa-apple-alt"></i> Cultivos</a></li>
+                    <li><a href="#contacto"><i class="fas fa-envelope"></i> Contacto</a></li>
+                    <li><a href="login.html"><i class="fas fa-user"></i> Extranet</a></li>
+                    <li><a href="login.html" id="cart-link"><i class="fas fa-shopping-cart"></i> Carrito (<span id="cart-count">0</span>)</a></li>
+                </ul>
+            </nav>
+        </div>
+    </header>
+
+    <section class="hero" id="inicio" role="region" aria-label="Inicio">
+        <div class="container">
+            <h1>Soluciones Agrícolas Sostenibles</h1>
+            <p>En Organicc S.A nos dedicamos a desarrollar y comercializar bioestimulantes agrícolas que mejoran el rendimiento de los cultivos de manera natural y sostenible.</p>
+            <a class="btn pulse" id="btn-offer">¿Deseas recibir ofertas?</a>
+        </div>
+    </section>
+
+    <!-- Sección de Productos -->
+    <section id="productos">
+        <div class="container">
+            <h2 class="section-title">Nuestros Productos</h2>
+            <button onclick="buscarProducto()" 
+                style="padding: 10px 20px; background-color:#7bbf43; color:white; border:none; border-radius:6px; cursor:pointer;">
+                Buscar Producto
+            </button>
+
+            <div class="products-grid" id="productsGrid">
+                <!-- Los productos se cargan dinámicamente desde JavaScript -->
+            </div>
+        </div>
+    </section>
+
+        <!-- Servicios Section -->
+    <section class="services-container" id="servicios">
+        <div class="container">
+            <h2 class="section-title">Nuestros Servicios</h2>
+            <div class="services-grid">
+                <div class="service-item">
+                    <div class="service-icon"><i class="fas fa-flask"></i></div>
+                    <h3>Asesoría Técnica</h3>
+                    <a href="tel:+51970788331" class="btn">Llama ahora</a>
+                    <p>Asesoramiento especializado para optimizar el uso de nuestros productos según tu cultivo.</p>
+                </div>
+
+                <div class="service-item">
+                    <div class="service-icon"><i class="fas fa-truck"></i></div>
+                    <h3>Entrega a Domicilio</h3>
+                    <p>Entregamos en la región, garantizando condiciones óptimas en el transporte.</p>
+                </div>
+
+                <div class="service-item">
+                    <div class="service-icon"><i class="fas fa-chart-line"></i></div>
+                    <h3>Seguimiento de Cultivos</h3>
+                    <p>Acompañamiento técnico para lograr los mejores resultados con nuestros productos.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Cultivos Section -->
+    <section id="cultivos">
+        <div class="container">
+            <h2 class="section-title">Cultivos que Beneficiamos</h2>
+            <div class="cultivos-grid">
+                <div class="cultivo-card">
+                    <div class="cultivo-img"><img src="palta.jpg" alt="Palta" loading="lazy"></div>
+                    <div class="cultivo-info"><h3>Palta</h3><p>Mejoramos tamaño y calidad de las paltas aumentando producción.</p></div>
+                </div>
+                <div class="cultivo-card">
+                    <div class="cultivo-img"><img src="arandanos.jpg" alt="Arándanos" loading="lazy"></div>
+                    <div class="cultivo-info"><h3>Arándanos</h3><p>Optimizamos sabor, color y valor nutricional.</p></div>
+                </div>
+                <div class="cultivo-card">
+                    <div class="cultivo-img"><img src="uvas.jpg" alt="Uvas" loading="lazy"></div>
+                    <div class="cultivo-info"><h3>Uvas</h3><p>Desarrollo de racimos más uniformes y mejor calidad para vinificación.</p></div>
+                </div>
+                <div class="cultivo-card">
+                    <div class="cultivo-img"><img src="citri.png" alt="Cítricos" loading="lazy"></div>
+                    <div class="cultivo-info"><h3>Cítricos</h3><p>Aumentamos rendimiento y resistencia al transporte.</p></div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Contacto Section -->
+    <section class="contact-container" id="contacto">
+        <div class="container">
+            <h2 class="section-title">Contáctanos</h2>
+            <div class="contact-content">
+                <div class="contact-info">
+                    <h3>Información de Contacto</h3>
+
+                    <div class="contact-item">
+                        <div class="contact-icon"><i class="fas fa-map-marker-alt"></i></div>
+                        <div><h4>Dirección</h4><p>Panamerica Norte Urb. San Lorenzo, Virú, Perú</p></div>
+                    </div>
+
+                    <div class="contact-item">
+                        <div class="contact-icon"><i class="fas fa-phone"></i></div>
+                        <div><h4>Teléfono</h4><p><a href="tel:+51970788331">+51 970788331</a></p></div>
+                    </div>
+
+                    <div class="contact-item">
+                        <div class="contact-icon"><i class="fas fa-envelope"></i></div>
+                        <div><h4>Email</h4><p>Normitapv.094@gmail.com</p></div>
+                    </div>
+
+                    <div class="contact-item">
+                        <div class="contact-icon"><i class="fab fa-whatsapp"></i></div>
+                        <div>
+                            <h4>WhatsApp</h4>
+                            <p>Haz clic para contactarnos por WhatsApp</p>
+                            <a href="https://wa.me/51970788331?text=Hola,%20estoy%20interesado%20en%20sus%20productos%20agropecuarios" class="btn btn-whatsapp" target="_blank">
+                                <i class="fab fa-whatsapp"></i> Escribir por WhatsApp
+                            </a>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Formulario -->
+                <div class="form-container">
+                    <h2>Envíanos un Mensaje</h2>
+                    <form class="contact-form" id="contactForm">
+                        <label for="nombre">Nombre</label>
+                        <input type="text" id="nombre" placeholder="Tu nombre" required>
+
+                        <label for="email">Email</label>
+                        <input type="email" id="email" placeholder="Tu correo" required>
+
+                        <label for="telefono">Teléfono</label>
+                        <input type="text" id="telefono" placeholder="+51 ...">
+
+                        <label for="mensaje">Mensaje</label>
+                        <textarea id="mensaje" placeholder="Escribe tu mensaje aquí" required></textarea>
+
+                        <button type="submit" class="btn-enviar">Enviar Mensaje</button>
+                    </form>
+
+                    <button class="btn" id="btnModalInfo">Abrir Información</button>
+                    
+                    <button class="btn" id="btnCreateDemo">Agregar elemento demo</button>
+                    
+                    <button class="btn" id="btnManipularDOM">Manipular DOM</button>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer>
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-about">
+                    <div class="footer-logo"><i class="fas fa-seedling"></i> Organicc<span>S.A</span></div>
+                    <p>Somos una empresa dedicada a la comercialización de productos agroquímicos de alta calidad, comprometidos con el desarrollo sostenible de la agricultura.</p>
+                    <div class="social-links">
+                        <a href="#" aria-label="Facebook"><i class="fab fa-facebook-f"></i></a>
+                        <a href="#" aria-label="Twitter"><i class="fab fa-twitter"></i></a>
+                        <a href="#" aria-label="Instagram"><i class="fab fa-instagram"></i></a>
+                        <a href="#" aria-label="LinkedIn"><i class="fab fa-linkedin-in"></i></a>
+                    </div>
+                </div>
+
+                <div class="footer-links">
+                    <h3>Enlaces Rápidos</h3>
+                    <ul>
+                        <li><a href="#inicio">Inicio</a></li>
+                        <li><a href="#productos">Productos</a></li>
+                        <li><a href="#servicios">Servicios</a></li>
+                        <li><a href="#cultivos">Cultivos</a></li>
+                        <li><a href="#contacto">Contacto</a></li>
+                    </ul>
+                </div>
+
+                <div class="footer-contact">
+                    <h3>Contacto</h3>
+                    <p><i class="fas fa-map-marker-alt"></i> Panamerica Norte Urb. San Lorenzo, Virú, Perú</p>
+                    <p><i class="fas fa-phone"></i> +51 970788331</p>
+                    <p><i class="fas fa-envelope"></i> Normitapv.094@gmail.com</p>
+                    <a href="https://wa.me/51970788331?text=Hola,%20estoy%20interesado%20en%20sus%20productos%20agropecuarios" class="btn btn-whatsapp" target="_blank">
+                        <i class="fab fa-whatsapp"></i> WhatsApp
+                    </a>
+                </div>
+            </div>
+
+            <div class="footer-bottom">
+                <p>&copy; 2025 Organicc S.A - Todos los derechos reservados</p>
+                <p>Diseñado con <i class="fas fa-heart"></i> por Ponce Villanueva Norma</p>
+            </div>
+        </div>
+    </footer>
+
+
+    <!-- Modal de Producto -->
+    <div class="modal" id="productModal" role="dialog" aria-modal="true" aria-hidden="true">
+        <div class="modal-content" role="document">
+            <button class="close-modal" aria-label="Cerrar modal" id="closeProductModal">&times;</button>
+            <div class="product-detail" id="productDetailContent">
+                <!-- contenido inyectado por JS -->
+            </div>
+        </div>
+    </div>
+
+    <!-- Modal de Ofertas -->
+    <div id="popup-overlay" class="popup-overlay">
+        <div class="popup-box">
+            <span class="close-btn" id="close-popup">&times;</span>
+            <h2>¡Suscríbete para recibir ofertas!</h2>
+            <p>Déjanos tu correo y recibirás promociones exclusivas.</p>
+            <div class="popup-input-group">
+                <input type="email" id="popup-email" placeholder="Ingresa tu correo" required>
+                <button id="popup-submit">Enviar</button>
+            </div>
+        </div>
+    </div>
+
+    <!-- Scripts -->
+    <script src="js/main.js"></script>
+    <script src="js/cart.js"></script>
+</body>
+</html>
